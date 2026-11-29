@@ -1,0 +1,5 @@
+work/itz-build/
+work/icons-apk/build/
+*.keystore
+*.idsig
+*.jks

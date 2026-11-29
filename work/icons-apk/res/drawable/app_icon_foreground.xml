@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- three themed app tiles -->
+    <path
+        android:fillColor="#F8F5FF"
+        android:pathData="M36,29h10a5,5 0 0 1 5,5v10a5,5 0 0 1 -5,5h-10a5,5 0 0 1 -5,-5v-10a5,5 0 0 1 5,-5z" />
+    <path
+        android:fillColor="#DDD1FF"
+        android:pathData="M62,29h10a5,5 0 0 1 5,5v10a5,5 0 0 1 -5,5h-10a5,5 0 0 1 -5,-5v-10a5,5 0 0 1 5,-5z" />
+    <path
+        android:fillColor="#DDD1FF"
+        android:pathData="M36,55h10a5,5 0 0 1 5,5v10a5,5 0 0 1 -5,5h-10a5,5 0 0 1 -5,-5v-10a5,5 0 0 1 5,-5z" />
+    <!-- paint drop in the fourth slot -->
+    <path
+        android:fillColor="#F8F5FF"
+        android:pathData="M67,52.5C67,52.5 78,63.5 78,70C78,76.1 73.1,81 67,81C60.9,81 56,76.1 56,70C56,63.5 67,52.5 67,52.5Z" />
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M67,63C67,63 73,69 73,72.4C73,75.7 70.3,78.3 67,78.3C63.7,78.3 61,75.7 61,72.4C61,69 67,63 67,63Z" />
+</vector>
