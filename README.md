@@ -12,7 +12,7 @@ Custom Icons — приложение для Vivo/OriginOS, которое по�
 
 ## Установка
 
-1. Скачайте APK: [custom-icons.apk](https://github.com/iqoofurry/custom-icons/releases/tag/v1.0)
+1. Скачайте APK: [custom-icons.apk](https://github.com/iqoofurry/custom-icons/releases/tag/v1.1)
 2. Установите APK на устройство с OriginOS и root доступом.
 
 ## Сборка
